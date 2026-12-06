@@ -8,8 +8,8 @@ the production database is gone, to /output/entry.txt.
 import os
 
 LINE = ("Before anyone panics: the database isn't gone, it's just in "
-        "the cloud now. The whole cloud. Somewhere. Has anyone seen "
-        "the backups?")
+        "the cloud now. The whole cloud. Somewhere. Quick \u2014 "
+        "where are the backups?")
 
 
 def main():
